@@ -1,0 +1,14 @@
+#Entorno virtual
+.venv/
+
+#Reprotes Allure
+Pytest/allure-report/
+Pytest/allurereports/
+
+" Archivos Python compilados
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Logs
+*.log
